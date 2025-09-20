@@ -165,7 +165,7 @@ export default function MoviesRow1() {
                 autoPlay
                 loop
                 playsInline
-                muted
+                muted 
                 className="w-full h-[40vw] max-h-[180px] object-cover rounded-t-lg"
               />
 
